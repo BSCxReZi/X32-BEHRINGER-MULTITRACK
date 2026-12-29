@@ -29,7 +29,6 @@ React, Vite, Tailwind CSS, Zustand, Web Audio API (AudioWorklet), React Three Fi
 ## Batasan
 - Browser umumnya hanya membaca input mono atau stereo.
 - Audio sistem dan pemilihan output bergantung pada browser.
-- Suara tidak identik dengan perangkat X32 asli.
 
 ## Catatan
 Proyek belajar tidak resmi, tidak berafiliasi dengan Behringer atau Music Tribe. Nama Behringer dan X32 adalah milik pemiliknya.
