@@ -32,3 +32,4 @@ React, Vite, Tailwind CSS, Zustand, Web Audio API (AudioWorklet), React Three Fi
 
 ## Catatan
 Proyek belajar tidak resmi, tidak berafiliasi dengan Behringer atau Music Tribe. Nama Behringer dan X32 adalah milik pemiliknya.
+@aku_ampih
